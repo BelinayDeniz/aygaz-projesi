@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aygaz | İletişim</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="top-warning">
+        <i class="fas fa-exclamation-triangle"></i> Bu site Web Tasarım dersi kapsamında yapılmıştır ve sitedeki bilgilerin geçerliliği yoktur.
+    </div>
+
+    <header id="header">
+        <div class="container header-container">
+            <a href="index.html" class="logo">AYGAZ <span class="dot">.</span></a>
+            <button class="mobile-menu-btn" id="mobile-menu-btn"><i class="fas fa-bars"></i></button>
+            <nav id="main-nav">
+                <ul>
+                    <li><a href="index.html">Ana Sayfa</a></li>
+                    <li><a href="hakkimizda.html">Hakkımızda</a></li>
+                    <li><a href="urunler.html">Ürünler / Hizmetler</a></li>
+                    <li><a href="surdurulebilirlik.html">Sürdürülebilirlik</a></li>
+                    <li><a href="iletisim.html" class="active">İletişim</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="page-banner">
+        <div class="banner-content fade-in">
+            <h1>İletişim</h1>
+            <p>Bize Her Zaman Ulaşabilirsiniz</p>
+        </div>
+    </section>
+
+    <main class="container page-content fade-in">
+        <div class="contact-wrapper">
+            <div class="contact-info-card">
+                <h3>Genel Müdürlük</h3>
+                <div class="info-item">
+                    <i class="fas fa-building"></i>
+                    <div>
+                        <strong>Adres:</strong>
+                        <p>Büyükdere Cad. No:145 Zincirlikuyu 34394 Şişli / İstanbul</p>
+                    </div>
+                </div>
+                <div class="info-item">
+                    <i class="fas fa-phone-alt"></i>
+                    <div>
+                        <strong>Müşteri İletişim Merkezi:</strong>
+                        <p>444 4 999</p>
+                    </div>
+                </div>
+                <div class="info-item">
+                    <i class="fas fa-envelope"></i>
+                    <div>
+                        <strong>E-Posta:</strong>
+                        <p>iletisim@aygaz.com.tr</p>
+                    </div>
+                </div>
+                
+                <div class="map-placeholder">
+                    <i class="fas fa-map-marked-alt"></i>
+                    <p>Haritada Görüntüle</p>
+                </div>
+            </div>
+            
+            <div class="contact-form-card">
+                <h3>Bize Yazın</h3>
+                <p class="form-desc">Soru, görüş ve önerileriniz için aşağıdaki formu doldurabilirsiniz.</p>
+                <form id="iletisimFormu">
+                    <div class="input-group">
+                        <label for="adSoyad">Adınız Soyadınız <span class="req">*</span></label>
+                        <input type="text" id="adSoyad" name="adSoyad" placeholder="Ad Soyad giriniz">
+                        <small class="error-text" id="nameError">Bu alan zorunludur.</small>
+                    </div>
+                    
+                    <div class="input-group">
+                        <label for="email">E-Posta Adresiniz</label>
+                        <input type="email" id="email" name="email" placeholder="ornek@mail.com">
+                    </div>
+
+                    <div class="input-group">
+                        <label for="mesaj">Mesajınız <span class="req">*</span></label>
+                        <textarea id="mesaj" name="mesaj" rows="4" placeholder="Mesajınızı buraya yazınız..."></textarea>
+                        <small class="error-text" id="messageError">Lütfen bir mesaj giriniz.</small>
+                    </div>
+                    
+                    <button type="submit" class="btn btn-primary w-100">
+                        Mesajı Gönder <i class="fas fa-paper-plane" style="margin-left: 5px;"></i>
+                    </button>
+                    <div id="successMessage" class="success-alert">Mesajınız başarıyla alınmıştır. Teşekkür ederiz!</div>
+                </form>
+            </div>
+        </div>
+    </main>
+
+    <footer style="background-color: #001f42 !important; color: #ffffff !important; padding: 50px 0 20px 0 !important; margin-top: 60px !important; font-family: 'Montserrat', sans-serif !important; display: block !important; width: 100% !important; box-sizing: border-box !important;">
+        <div style="display: flex !important; justify-content: space-between !important; flex-wrap: wrap !important; gap: 30px !important; max-width: 1200px !important; margin: 0 auto !important; padding: 0 20px !important; box-sizing: border-box !important;">
+            
+            <div style="flex: 1 !important; min-width: 250px !important;">
+                <h3 style="color: white !important; margin: 0 0 15px 0 !important; font-size: 22px !important; font-weight: 700 !important; font-family: 'Montserrat', sans-serif !important;">AYGAZ<span style="color: #e50000 !important;">.</span></h3>
+                <p style="font-size: 14px !important; line-height: 1.6 !important; color: #ccc !important; margin: 0 0 15px 0 !important;">Yenilikçi çözümlerimizle işinizi büyütüyor, geleceğe birlikte yön veriyoruz.</p>
+                <div style="display: flex !important; gap: 15px !important;">
+                    <a href="#" style="color: white !important; text-decoration: none !important; font-size: 18px !important;"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" style="color: white !important; text-decoration: none !important; font-size: 18px !important;"><i class="fab fa-twitter"></i></a>
+                    <a href="#" style="color: white !important; text-decoration: none !important; font-size: 18px !important;"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#" style="color: white !important; text-decoration: none !important; font-size: 18px !important;"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+            
+            <div style="flex: 1 !important; min-width: 150px !important;">
+                <h4 style="color: white !important; margin: 0 0 15px 0 !important; font-size: 16px !important; font-weight: 600 !important; letter-spacing: 1px !important;">HIZLI LİNKLER</h4>
+                <ul style="list-style: none !important; padding: 0 !important; margin: 0 !important; font-size: 14px !important;">
+                    <li style="margin-bottom: 10px !important;"><a href="index.html" style="color: #ccc !important; text-decoration: none !important;">Ana Sayfa</a></li>
+                    <li style="margin-bottom: 10px !important;"><a href="hakkimizda.html" style="color: #ccc !important; text-decoration: none !important;">Hakkımızda</a></li>
+                    <li style="margin-bottom: 10px !important;"><a href="urunler.html" style="color: #ccc !important; text-decoration: none !important;">Ürünler / Hizmetler</a></li>
+                    <li style="margin-bottom: 10px !important;"><a href="surdurulebilirlik.html" style="color: #ccc !important; text-decoration: none !important;">Sürdürülebilirlik</a></li>
+                    <li style="margin-bottom: 10px !important;"><a href="iletisim.html" style="color: #ccc !important; text-decoration: none !important;">İletişim</a></li>
+                </ul>
+            </div>
+
+            <div style="flex: 1 !important; min-width: 150px !important;">
+                <h4 style="color: white !important; margin: 0 0 15px 0 !important; font-size: 16px !important; font-weight: 600 !important; letter-spacing: 1px !important;">HİZMETLERİMİZ</h4>
+                <ul style="list-style: none !important; padding: 0 !important; margin: 0 !important; font-size: 14px !important; color: #ccc !important;">
+                    <li style="margin-bottom: 10px !important;">Ev Çözümleri</li>
+                    <li style="margin-bottom: 10px !important;">Otogaz Çözümleri</li>
+                    <li style="margin-bottom: 10px !important;">Sanayi Çözümleri</li>
+                    <li style="margin-bottom: 10px !important;">Aygaz Su</li>
+                </ul>
+            </div>
+
+            <div style="flex: 1 !important; min-width: 250px !important;">
+                <h4 style="color: white !important; margin: 0 0 15px 0 !important; font-size: 16px !important; font-weight: 600 !important; letter-spacing: 1px !important;">İLETİŞİM</h4>
+                <ul style="list-style: none !important; padding: 0 !important; margin: 0 !important; font-size: 14px !important; color: #ccc !important; line-height: 1.6 !important;">
+                    <li style="margin-bottom: 10px !important;"><i class="fas fa-phone-alt" style="color: #e50000 !important; margin-right: 8px !important;"></i> 444 4 999</li>
+                    <li style="margin-bottom: 10px !important;"><i class="fas fa-envelope" style="color: #e50000 !important; margin-right: 8px !important;"></i> iletisim@aygaz.com.tr</li>
+                    <li style="margin-bottom: 10px !important; display: flex !important; gap: 8px !important;"><i class="fas fa-map-marker-alt" style="color: #e50000 !important; margin-top: 4px !important;"></i> <span>Büyükdere Cad. No:145 Zincirlikuyu Şişli / İstanbul</span></li>
+                </ul>
+            </div>
+        </div>
+        
+        <div style="text-align: center !important; padding-top: 20px !important; margin-top: 30px !important; border-top: 1px solid #334d6b !important; width: 100% !important;">
+            <p style="margin: 0 !important; font-size: 13px !important; color: #ccc !important;">&copy; 2025 Aygaz (Eğitim Projesi) - Belinay Deniz tarafından tasarlanmıştır. Tüm hakları saklıdır.</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
